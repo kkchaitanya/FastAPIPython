@@ -1,0 +1,5 @@
+test
+Pass@123
+mongodb+srv://test:<db_password>@cluster0.rnvxpt8.mongodb.net/?appName=Cluster0
+krishna
+mongodb+srv://krishna:7NIR8dalpuObygv6@cluster0.rnvxpt8.mongodb.net/?appName=Cluster0
